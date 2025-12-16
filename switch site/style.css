@@ -1,0 +1,391 @@
+:root{
+    --yasil:#54d154;
+    --boz:#f1f1f1;
+}
+
+.bg-ag{background-color: #fff;}
+.bg-yasil{background-color: var(--yasil);}
+.bg-boz{background-color: var(--boz);}
+.bg-yasil2{background-color: #3eba3e;}
+.header{
+    height: 100vh;
+    background:url('/img/headerbg.jpg') center/cover;}
+
+nav ul li{
+    color: #ffffff;
+    padding: 0 10px;
+}
+nav ul li a{
+    font:bold 1em 'Proxima Nova';}
+.header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center; 
+    padding: 5px 30px;
+}
+h1{
+    font: bold 2.4em 'Montserrat';
+    color: #ffffff;   
+}
+#work{
+    padding: 7px;
+    background-color: var(--yasil);
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.scrolldown input{
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    text-align: center;
+   
+}
+#search{display: flex;}
+#search>* {
+    height: 27px;
+    border: none;
+    background: #ffffffcc;
+    padding: 6px 15px;
+}
+#search [type="search"] { border-radius: 14px 0 0 14px;}
+#search [type="submit"] { border-radius: 0 15px 14px 0;}
+#search [type="submit"] img { height: 14px;}
+
+ h2{
+    font: 1.25em 'Montserrat';
+    letter-spacing: 4px;
+    color: #828181;
+    text-align: center;
+    margin-top: 40px;
+
+ }
+ hr {
+    border: none;
+    height: 2px;
+    width: 40px;
+    background: #828181;
+}
+h6{
+    font-size: 1em 'Myriad Pro';
+    color: #b7b3b3;
+    text-align: center;
+}
+h3{
+    font:bold 1.5em 'Proxima Nova';
+    color: #828181;
+    text-align: center;
+    margin-bottom: 20px;
+}
+p{
+    font-size: bold 0.9em 'Montserrat';
+    color: #828181;
+    text-align: center;
+}
+.btn1{
+    width: 120px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: var(--yasil);
+    margin-top: 25px;
+}
+article a{
+    display: flex;
+    font: bold 1em 'Proxima Nova';
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+    height: 140px;
+    border: none;
+    border-radius: 30px;
+    color: var(--yasil);
+    background: #e1f3e1;
+    font-size: 4.5em;
+    margin: 70px auto 25px auto;
+}
+.bg-yasil{
+    margin-top:70px ;
+    padding-bottom:30px ;
+}
+.bg-yasil h2{
+    color: #207b20;
+    margin-top: 40px;
+}
+.bg-yasil h6{color: #2b9b2b;}
+#btn3{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+#btn3 button{
+    height: 33px;
+    border: 1px solid #2b9b2b;
+    font: 1em 'Proxima Nova';
+    background: #fff;
+    color: #2b9b2b;
+    padding: 6px 20px;
+    margin-bottom: 55px;
+}
+#btn3 button:first-child{border-radius: 1em 0 0 1em;}
+#btn3 button:last-child{border-radius:0 1em 1em 0;}
+#btn3 button.active{
+    background: #2b9b2b;
+    color: #fff;
+}
+.gallery img{
+    width: 100%;
+    padding: 10px 20px;
+}
+.gallery{margin-bottom: 40px;}
+section{
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+}
+section h6 {
+    margin-bottom:70px ;
+    color: #b7b3b3;
+}
+.test1{
+    display: flex;
+    justify-content: center;
+}
+.test1 i{color:#e0dfdf;}
+.test1 h6{color: #000;}
+.herp{display: flex;}
+.herp i{font-size: 30px;
+        color: var(--boz);}
+.herp h6{color: #000;}
+.gal2{
+    background-color:var(--boz) ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+    
+}
+.gal2 img{
+        color: var(--boz);
+        width: 100%;
+        object-fit: cover;
+        margin: 10px;
+        padding: 10px 20px;
+}
+ #client{
+    display: block;
+    width: 200px;
+    height: 30px;
+    border:none;
+    border-radius:15px ;
+    background-color: #dddcdc;
+    margin: 0 auto 20px auto;
+    color: var(--boz);
+ }
+ .gal3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+ .gal3 img{
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    background-position: center;
+    margin: 20px 0 20px 20px;
+ }
+ .p1{
+    display: flex;
+ }
+ .p1 p{
+    color: white;
+    font:bold 1.5em 'Myriad Pro';
+    margin: 50px 0 0 20px;
+ }
+ #elaqe{
+    width: 100px;
+    height: 30px;
+    border: 1px solid var(--boz);
+    background-color: #fff;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 0 0 20px;
+ }
+ #elaqe i{
+    color: navy;
+ }
+ .resp{
+    display: flex;
+    flex-direction: column;
+ }
+ .bg-yasil2{
+    display: flex;
+    justify-content: center;
+   align-items: center; 
+ }
+ .bg-yasil2 button{
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--yasil);
+    color: #fff;
+    padding: 10px;
+    margin: 25px auto;
+ }
+ footer{
+    background: #333;
+    
+    position: relative;
+ }
+ footer h2{
+    text-transform: uppercase;
+    color: #fff;
+
+ }
+  footer hr {
+    border: none;
+    height: 2px;
+    width: 40px;
+    background: #fff;
+}
+.aboutus p{
+    color: white;
+    max-width: 600px;}
+.aboutus{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.aboutus #elaqe{
+    margin-top: 15px;
+}
+.recentposts{
+    background-color: #333;
+}
+.contactus{
+    background-color: #333;
+}
+.gal4 img{
+    display: flex;
+    flex-direction: column;
+    width: 100px;
+    margin: 15px 0 15px 15px;
+}
+.resp1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.resp1 p{
+    margin-left: 20px;
+}
+.contactus{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contactus p{color: #fff;
+text-align: center;
+max-width: 600px;
+ margin-bottom: 20px;
+}
+.recentposts p{color: #fff;}
+#inp{
+    width: 200px;
+    height: 30px;
+    border-radius: 2px;
+    background-color: #444;
+}
+#text{
+    width: 200px;
+    background-color: #444;
+}
+.contactus button{
+    margin-top: 5px;
+    border-radius: 2px;
+    color: #fff;
+    background-color: var(--yasil);
+    width: 200px;
+    height: 40px;
+}
+/* --------------------------------------------------------- */
+@media only screen and (min-width: 768px) {
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+ul{
+    order: -1;
+    display: flex;
+}
+ul li a:hover, ul li a.active{
+    font-weight: bold;
+    border-top: 5px solid var(--yasil);
+}
+.articles{
+    display: flex;
+}
+#btn3 button:hover{
+    background-color:#2b9b2b;
+    color: #fff;
+}
+.gallery{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: auto;
+    max-width: 980px;
+}
+.gallery img{
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    padding:0;
+}
+.gal2{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 980px;
+    margin: auto;
+}
+
+.gal2 img{
+    max-width: 200px;   
+    object-fit: cover;
+}
+.gal3{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    margin: auto;
+  
+}
+footer{
+     display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+}
+
+}
